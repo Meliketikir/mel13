@@ -1,0 +1,36 @@
+@model mel13.Models.Department
+
+@{
+    ViewData["Title"] = "Departman Ekle";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="mb-0">Departman Ekle</h4>
+                </div>
+                <div class="card-body">
+
+                    <form asp-action="Create">
+                        <div class="mb-3">
+                            <label asp-for="Name" class="form-label">Departman adý</label>
+                            <input asp-for="Name" class="form-control" placeholder="Departman adýný giriniz" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100">Kaydet</button>
+                    </form>
+
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <a asp-action="Index" class="btn btn-outline-secondary">Geri Dön</a>
+            </div>
+
+        </div>
+    </div>
+</div>

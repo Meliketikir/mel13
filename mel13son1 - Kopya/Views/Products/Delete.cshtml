@@ -1,0 +1,26 @@
+@model mel13.Models.Product
+
+<h2>Ürün Sil</h2>
+
+<p><strong>@Model.Name</strong> adlý ürünü silmek istiyor musunuz?</p>
+
+<button id="confirmDelete" class="btn btn-danger">Evet, Sil</button>
+<a href="@Url.Action("Index", "Products")" class="btn btn-secondary">Ýptal</a>
+
+<script>
+    document.getElementById("confirmDelete").addEventListener("click", function () {
+        fetch(`/Products/DeleteConfirmed/${@Model.Id}`, {
+            method: "POST"
+        })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    alert(data.message);
+                    window.location.href = "/Products";
+                } else {
+                    alert("Hata: " + data.message);
+                }
+            })
+            .catch(err => console.error(err));
+    });
+</script>

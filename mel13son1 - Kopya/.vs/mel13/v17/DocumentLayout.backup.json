@@ -1,0 +1,995 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\controllers\\productcatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:controllers\\productcatscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\listbycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\listbycategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productcategoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250903143833_cozum1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250903143833_cozum1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\stockrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\stockrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\stockcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\stockcheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productcat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productcat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250901104135_addextravaluetoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250901104135_addextravaluetoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250829124609_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250829124609_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829124301_AddProductCatEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250829124301_AddProductCatEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123932_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250829123932_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123356_SeedCategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250829123356_SeedCategories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productproductcat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productproductcat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\dtos\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:dtos\\productlistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250827093705_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250827093705_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productdepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productdepartmentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\departmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\departmentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202522_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820202522_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202211_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250820202211_UpdateModels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\mel13.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:mel13.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\products\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\mel13.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:mel13.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\statusupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\statusupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\models\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:models\\productstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\department\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250815110004_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250815110004_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814140239_AddProductDepoDurum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814140239_AddProductDepoDurum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814134859_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814134859_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130959_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814130959_AddProductDepoDurumTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130644_FixDepartments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814130644_FixDepartments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123527_AddProductDepoDurumV2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814123527_AddProductDepoDurumV2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123135_AddProductDepoDurum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814123135_AddProductDepoDurum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814111118_AddSubeColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250814111118_AddSubeColumns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250829125130_pendingchanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250829125130_pendingchanges.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250901130629_fixstockrowprimarykey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250901130629_fixstockrowprimarykey.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250903122802_seeddemoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250903122802_seeddemoproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|c:\\users\\mel\u0130ke tikir\\source\\repos\\mel13\\migrations\\20250903122111_addstockchecktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1046E7AE-6221-4D7D-8343-AEF158C51A97}|mel13.csproj|solutionrelative:migrations\\20250903122111_addstockchecktable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAqwN0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T14:32:39.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StockRow.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StockRow.cs",
+              "RelativeDocumentMoniker": "Models\\StockRow.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StockRow.cs",
+              "RelativeToolTip": "Models\\StockRow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T12:48:11.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:06:29.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductCategoryViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductCategoryViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProductCategoryViewModel.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductCategoryViewModel.cs",
+              "RelativeToolTip": "Models\\ProductCategoryViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T11:54:04.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAUwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:32:07.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ListByCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\ListByCategory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\ListByCategory.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\ListByCategory.cshtml",
+              "RelativeToolTip": "Views\\Products\\ListByCategory.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAUwFcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-29T11:56:26.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductCatsController.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\ProductCatsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductCatsController.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\ProductCatsController.cs",
+              "RelativeToolTip": "Controllers\\ProductCatsController.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:22:06.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250903143833_Cozum1.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903143833_Cozum1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250903143833_Cozum1.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903143833_Cozum1.cs",
+              "RelativeToolTip": "Migrations\\20250903143833_Cozum1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:38:33.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:11:34.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StockCheck.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StockCheck.cs",
+              "RelativeDocumentMoniker": "Models\\StockCheck.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StockCheck.cs",
+              "RelativeToolTip": "Models\\StockCheck.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:20:32.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductCat.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductCat.cs",
+              "RelativeDocumentMoniker": "Models\\ProductCat.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductCat.cs",
+              "RelativeToolTip": "Models\\ProductCat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:37:45.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductListViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProductListViewModel.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductListViewModel.cs",
+              "RelativeToolTip": "Models\\ProductListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:26:20.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "20250903122802_SeedDemoProducts.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903122802_SeedDemoProducts.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250903122802_SeedDemoProducts.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903122802_SeedDemoProducts.cs",
+              "RelativeToolTip": "Migrations\\20250903122802_SeedDemoProducts.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAASwB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:28:02.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "20250903122111_AddStockCheckTable.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903122111_AddStockCheckTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250903122111_AddStockCheckTable.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250903122111_AddStockCheckTable.cs",
+              "RelativeToolTip": "Migrations\\20250903122111_AddStockCheckTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:21:11.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250901104135_AddExtraValueToProducts.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250901104135_AddExtraValueToProducts.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901104135_AddExtraValueToProducts.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250901104135_AddExtraValueToProducts.cs",
+              "RelativeToolTip": "Migrations\\20250901104135_AddExtraValueToProducts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T10:41:36.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "20250901130629_FixStockRowPrimaryKey.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250901130629_FixStockRowPrimaryKey.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250901130629_FixStockRowPrimaryKey.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250901130629_FixStockRowPrimaryKey.cs",
+              "RelativeToolTip": "Migrations\\20250901130629_FixStockRowPrimaryKey.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T13:06:29.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20250829124609_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829124609_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250829124609_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829124609_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250829124609_InitialCreate.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:46:09.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAqwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T14:33:30.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250829123932_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123932_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250829123932_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123932_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20250829123932_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:39:32.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "20250829125130_PendingChanges.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829125130_PendingChanges.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250829125130_PendingChanges.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829125130_PendingChanges.cs",
+              "RelativeToolTip": "Migrations\\20250829125130_PendingChanges.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:51:30.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250829124301_AddProductCatEntity.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829124301_AddProductCatEntity.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250829124301_AddProductCatEntity.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829124301_AddProductCatEntity.cs",
+              "RelativeToolTip": "Migrations\\20250829124301_AddProductCatEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:43:01.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250829123356_SeedCategories.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123356_SeedCategories.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250829123356_SeedCategories.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250829123356_SeedCategories.cs",
+              "RelativeToolTip": "Migrations\\20250829123356_SeedCategories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T12:33:56.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductProductCat.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductProductCat.cs",
+              "RelativeDocumentMoniker": "Models\\ProductProductCat.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductProductCat.cs",
+              "RelativeToolTip": "Models\\ProductProductCat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T12:22:07.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Dtos\\ProductListViewModel.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductListViewModel.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Dtos\\ProductListViewModel.cs",
+              "RelativeToolTip": "Dtos\\ProductListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:34:54.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250827093705_UpdateModels.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250827093705_UpdateModels.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250827093705_UpdateModels.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250827093705_UpdateModels.cs",
+              "RelativeToolTip": "Migrations\\20250827093705_UpdateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:37:05.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:31:09.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductDepartmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductDepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ProductDepartmentViewModel.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductDepartmentViewModel.cs",
+              "RelativeToolTip": "Models\\ProductDepartmentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:59:05.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductDepartment.cs",
+              "RelativeDocumentMoniker": "Models\\ProductDepartment.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductDepartment.cs",
+              "RelativeToolTip": "Models\\ProductDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:22:12.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Models\\Department.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\Department.cs",
+              "RelativeToolTip": "Models\\Department.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:06:13.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DepartmentStatus.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\DepartmentStatus.cs",
+              "RelativeDocumentMoniker": "Models\\DepartmentStatus.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\DepartmentStatus.cs",
+              "RelativeToolTip": "Models\\DepartmentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T13:59:29.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "package-lock.json",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\package-lock.json",
+              "RelativeDocumentMoniker": "package-lock.json",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\package-lock.json",
+              "RelativeToolTip": "package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T13:54:24.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T11:07:37.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAwFMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T15:12:22.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:07:49.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250820202211_UpdateModels.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202211_UpdateModels.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820202211_UpdateModels.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202211_UpdateModels.cs",
+              "RelativeToolTip": "Migrations\\20250820202211_UpdateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T20:22:11.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250820202522_UpdateModels.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202522_UpdateModels.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250820202522_UpdateModels.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250820202522_UpdateModels.cs",
+              "RelativeToolTip": "Migrations\\20250820202522_UpdateModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T20:25:22.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T12:01:49.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAASwBQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:31:46.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Products\\Details.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Products\\Details.cshtml",
+              "RelativeToolTip": "Views\\Products\\Details.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAASwBEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:31:25.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "mel13.csproj",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\mel13.csproj",
+              "RelativeDocumentMoniker": "mel13.csproj",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\mel13.csproj",
+              "RelativeToolTip": "mel13.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-11T11:06:59.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-18T11:35:26.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "mel13",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\mel13.csproj",
+              "RelativeDocumentMoniker": "mel13.csproj",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\mel13.csproj",
+              "RelativeToolTip": "mel13.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-18T11:35:22.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StatusUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StatusUpdateDto.cs",
+              "RelativeDocumentMoniker": "Models\\StatusUpdateDto.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\StatusUpdateDto.cs",
+              "RelativeToolTip": "Models\\StatusUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T10:20:15.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ProductStatus.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductStatus.cs",
+              "RelativeDocumentMoniker": "Models\\ProductStatus.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Models\\ProductStatus.cs",
+              "RelativeToolTip": "Models\\ProductStatus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:39:27.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAEwB4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:41:31.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAEwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T11:50:53.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Details.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Details.cshtml",
+              "RelativeToolTip": "Views\\Department\\Details.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAEwBUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T11:50:46.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAEwBUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:49:18.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-08-15T11:10:03.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250814140239_AddProductDepoDurum.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814140239_AddProductDepoDurum.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814140239_AddProductDepoDurum.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814140239_AddProductDepoDurum.cs",
+              "RelativeToolTip": "Migrations\\20250814140239_AddProductDepoDurum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T14:02:39.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "20250815110004_AddProductDepoDurumTable.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250815110004_AddProductDepoDurumTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250815110004_AddProductDepoDurumTable.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250815110004_AddProductDepoDurumTable.cs",
+              "RelativeToolTip": "Migrations\\20250815110004_AddProductDepoDurumTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T11:00:04.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250814134859_AddProductDepoDurumTable.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814134859_AddProductDepoDurumTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814134859_AddProductDepoDurumTable.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814134859_AddProductDepoDurumTable.cs",
+              "RelativeToolTip": "Migrations\\20250814134859_AddProductDepoDurumTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:48:59.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20250814130959_AddProductDepoDurumTable.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130959_AddProductDepoDurumTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814130959_AddProductDepoDurumTable.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130959_AddProductDepoDurumTable.cs",
+              "RelativeToolTip": "Migrations\\20250814130959_AddProductDepoDurumTable.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:09:59.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "20250814130644_FixDepartments.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130644_FixDepartments.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814130644_FixDepartments.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814130644_FixDepartments.cs",
+              "RelativeToolTip": "Migrations\\20250814130644_FixDepartments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T13:06:44.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20250814123527_AddProductDepoDurumV2.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123527_AddProductDepoDurumV2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814123527_AddProductDepoDurumV2.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123527_AddProductDepoDurumV2.cs",
+              "RelativeToolTip": "Migrations\\20250814123527_AddProductDepoDurumV2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T12:35:27.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20250814123135_AddProductDepoDurum.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123135_AddProductDepoDurum.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814123135_AddProductDepoDurum.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814123135_AddProductDepoDurum.cs",
+              "RelativeToolTip": "Migrations\\20250814123135_AddProductDepoDurum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T12:31:35.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20250814111118_AddSubeColumns.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814111118_AddSubeColumns.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250814111118_AddSubeColumns.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Migrations\\20250814111118_AddSubeColumns.cs",
+              "RelativeToolTip": "Migrations\\20250814111118_AddSubeColumns.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T11:11:18.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:36:10.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-12T12:26:14.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-11T15:05:04.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\MEL\u0130KE TIKIR\\Source\\Repos\\mel13\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T14:33:33.505Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

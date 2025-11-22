@@ -1,0 +1,157 @@
+﻿@model mel13.Models.ProductListViewModel
+
+@{
+    ViewData["Title"] = "Ürün Listesi";
+
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>Ürün Listesi</h2>
+
+@if (TempData["FormErrors"] != null)
+
+{
+    <div class="alert alert-danger">
+        @TempData["FormErrors"]
+    </div>
+}
+
+<table class="table table-bordered text-center">
+    <thead>
+        <tr>
+            <th rowspan="2">Sıra</th>
+            <th rowspan="2">Ürün</th>
+            <th rowspan="2">Kategoriler</th> @* ✅ Kategori ID yerine isimler eklendi *@
+            <th colspan="2">Şube A</th>
+            <th colspan="2">Şube B</th>
+        </tr>
+        <tr>
+            <th>Sütun 1</th>
+            <th>Sütun 2</th>
+            <th>Sütun 1</th>
+            <th>Sütun 2</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Products == null || !Model.Products.Any())
+
+        {
+            <tr>
+                <td colspan="7">Henüz ürün eklenmedi.</td>
+            </tr>
+        }
+
+        else
+
+        {
+
+            var sira = 1;
+
+            foreach (var product in Model.Products)
+
+            {
+                <tr>
+                    <td>@sira</td>
+                    <td>@product.Name</td>
+
+                    <td>
+                        @if (product.ProductProductCats != null && product.ProductProductCats.Any())
+
+                        {
+
+                            foreach (var cat in product.ProductProductCats)
+
+                            {
+                                <span class="badge bg-primary">@cat.ProductCat.CategoryName</span>
+                            }
+
+                        }
+
+                        else
+
+                        {
+                            <span class="text-muted">Kategori yok</span>
+                        }
+                    </td>
+
+                    <!-- Şube A - Sütun 1 -->
+                    <td>
+                        <input type="checkbox"
+                               data-product-id="@product.Id"
+                               data-sube="A"
+                               data-sutun="1"
+                               @(product.ProductDepartments?.Any(x => x.DepartmentId == 1 && x.IsActive) == true ? "checked" : "") />
+                    </td>
+
+                    <!-- Şube A - Sütun 2 -->
+                    <td>
+                        <input type="checkbox"
+                               data-product-id="@product.Id"
+                               data-sube="A"
+                               data-sutun="2"
+                               @(product.ProductDepartments?.Any(x => x.DepartmentId == 2 && x.IsActive) == true ? "checked" : "") />
+                    </td>
+
+                    <!-- Şube B - Sütun 1 -->
+                    <td>
+                        <input type="checkbox"
+                               data-product-id="@product.Id"
+                               data-sube="B"
+                               data-sutun="1"
+                               @(product.ProductDepartments?.Any(x => x.DepartmentId == 3 && x.IsActive) == true ? "checked" : "") />
+                    </td>
+
+                    <!-- Şube B - Sütun 2 -->
+                    <td>
+                        <input type="checkbox"
+                               data-product-id="@product.Id"
+                               data-sube="B"
+                               data-sutun="2"
+                               @(product.ProductDepartments?.Any(x => x.DepartmentId == 4 && x.IsActive) == true ? "checked" : "") />
+                    </td>
+                </tr>
+
+                sira++;
+
+            }
+
+        }
+    </tbody>
+</table>
+
+@section Scripts {
+    <script>
+        document.addEventListener("change", function (e) {
+            if (e.target.type === "checkbox") {
+                const checkbox = e.target;
+
+                const dto = {
+                    ProductId: parseInt(checkbox.getAttribute("data-product-id")),
+                    Sube: checkbox.getAttribute("data-sube"),
+                    Sutun: parseInt(checkbox.getAttribute("data-sutun")),
+                    Durum: checkbox.checked
+                };
+
+                fetch("@Url.Action("UpdateStatus", "Products")", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "RequestVerificationToken": document.querySelector('input[name="__RequestVerificationToken"]')?.value
+                    },
+                    body: JSON.stringify(dto)
+                })
+                    .then(r => r.json())
+                    .then(data => {
+                        if (!data.success) {
+                            alert("Hata: Güncelleme başarısız!");
+                            checkbox.checked = !checkbox.checked;
+                        }
+                    })
+                    .catch(err => {
+                        console.error("Ajax hatası:", err);
+                        checkbox.checked = !checkbox.checked;
+                    });
+            }
+        });
+    </script>
+}

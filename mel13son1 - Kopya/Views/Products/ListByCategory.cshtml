@@ -1,0 +1,95 @@
+﻿@model ProductCategoryViewModel
+
+<h2>Ürün Listesi</h2>
+
+<form asp-action="ListByCategory" method="get" class="mb-3">
+    <select name="categoryId" onchange="this.form.submit()" class="form-select w-auto d-inline-block">
+        <option value="">--Kategori Seçiniz--</option>
+        @foreach (var cat in Model.Categories)
+        {
+            <option value="@cat.ProductCatId" selected="@(cat.ProductCatId == Model.SelectedCategoryId)">
+                @cat.CategoryName
+            </option>
+        }
+    </select>
+</form>
+
+@if (Model.Products != null && Model.Products.Any())
+{
+    <table class="table table-bordered table-hover text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Ürün ID</th>
+                <th>Ürün Adı</th>
+                <th>Kategori</th>
+                <th>Sistem Stok</th>
+                <th>Sayım</th>
+                <th>Fark</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var product in Model.Products)
+            {
+                <tr>
+                    <td>@product.Id</td>
+                    <td>@product.Name</td>
+                    <td>@product.ProductCat?.CategoryName</td>
+                    <td id="system-@product.Id">@product.CurrentStock</td>
+                    <td style="width:120px;">
+                        <input type="number"
+                               class="counted-input form-control form-control-sm text-center"
+                               placeholder="0"
+                               data-id="@product.Id"
+                               style="max-width:90px; margin:auto;" />
+                    </td>
+                    <td id="diff-@product.Id">-</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button type="button" id="saveBtn" class="btn btn-primary mt-3">Kaydet</button>
+}
+else
+{
+    <p class="text-muted">Kategoriye ait ürün bulunamadı.</p>
+}
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('.counted-input').forEach(input => {
+            input.addEventListener('input', function () {
+                let id = parseInt(this.dataset.id);
+                let counted = parseFloat(this.value.replace(',', '.')) || 0;
+                let systemStock = parseFloat(document.getElementById("system-" + id).innerText) || 0;
+                let diff = counted - systemStock;
+
+                let diffCell = document.getElementById("diff-" + id);
+                diffCell.innerText = diff.toFixed(2);
+                diffCell.style.color = diff > 0 ? "green" : diff < 0 ? "red" : "black";
+            });
+        });
+
+        document.getElementById('saveBtn').addEventListener('click', function () {
+            let updates = [];
+            document.querySelectorAll('.counted-input').forEach(input => {
+                updates.push({
+                    ProductId: parseInt(input.dataset.id),
+                    CountedQuantity: parseFloat(input.value.replace(',', '.')) || 0
+                });
+            });
+
+            updates.forEach(update => {
+                fetch('/Products/CheckStock?productId=' + update.ProductId + '&countedQuantity=' + update.CountedQuantity, {
+                    method: 'POST'
+                }).then(res => res.json())
+                  .then(data => {
+                      document.getElementById('system-' + update.ProductId).innerText = data.systemStock;
+                      document.getElementById('diff-' + update.ProductId).innerText = data.difference.toFixed(2);
+                  });
+            });
+
+            alert("Stok sayımları kaydedildi.");
+        });
+    </script>
+}
